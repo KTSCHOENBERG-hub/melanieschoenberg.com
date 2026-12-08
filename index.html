@@ -52,10 +52,10 @@ ul,ol{padding:0;list-style:none}
 .text-link:hover{color:var(--accent)}
 
 /* Top bar */
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:12px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:clamp(16px,8vh,96px);padding-bottom:12px}
 .top nav ul{display:flex;gap:6px;margin-left:-14px}
 .top .btn{margin-left:auto}
-.top nav a{display:block;padding:10px 14px;border-radius:999px;font-weight:500;font-size:16px;text-decoration:none;color:var(--soft);transition:color .18s ease}
+.top nav a{display:block;padding:10px 14px;border-radius:999px;font-weight:500;font-size:18px;text-decoration:none;color:var(--soft);transition:color .18s ease}
 .top nav a:hover{color:var(--accent)}
 .top nav a{white-space:nowrap}
 @media (max-width:980px){.top{display:none}}
@@ -992,7 +992,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   <section id="contact" class="wrap contact">
     <div class="contact-panel">
     <p class="lead">Building a healthcare team that delivers?</p>
-    <a class="talk" href="mailto:melanieschoenberg@outlook.com" aria-label="Let's talk: email melanieschoenberg@outlook.com">Let&rsquo;s talk</a>
+    <a class="talk" href="mailto:melanieschoenberg@outlook.com" aria-label="Let's connect: email melanieschoenberg@outlook.com">Let&rsquo;s connect</a>
     <p class="looking">Patients feel it when the team behind them falls behind. I make sure that doesn&rsquo;t happen. Five years in medical supply and a year of hospital rotations showed me how a late order or a missed follow-up reaches the bedside, so I build clear plans and see them through. I earned my degree while working full time. I&rsquo;ll bring that drive to your hospital, clinic or research team while I work toward medical school.</p>
     <div class="reach">
       <a class="btn btn-dark email-pill" href="mailto:melanieschoenberg@outlook.com?subject=Healthcare%20role">Email me</a>

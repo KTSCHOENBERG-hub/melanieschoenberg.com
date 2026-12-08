@@ -563,10 +563,11 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
 @media (max-width:760px){
   body{font-size:16.5px}
   .top nav{display:none}
-  .hero-top{display:block;position:relative;margin-top:30px}
-  .name{font-size:min(18.5vw,96px)}
+  .hero{position:relative;justify-content:flex-start}
+  .hero-top,.portrait-wrap:has(.board){display:contents}
+  .name{font-size:min(18.5vw,96px);margin-top:30px}
   .portrait-wrap{position:static;padding:0}
-  .sticker{top:calc(min(18.5vw,96px) * .485 - 38px);right:auto;left:calc(min(18.5vw,96px) * 3.93 - 42px);width:84px;height:84px;padding:7px;font-size:11.5px;line-height:1.15}
+  .sticker{top:calc(min(18.5vw,96px) * .485);right:auto;left:calc(var(--gutter) + min(18.5vw,96px) * 3.93 - 42px);width:84px;height:84px;padding:7px;font-size:11.5px;line-height:1.15}
   .hero-row{gap:24px}
   .intro{flex-basis:100%}
   .actions{flex:1 1 100%}
@@ -575,8 +576,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   .portrait{width:100%;height:auto;aspect-ratio:4 / 5;max-height:420px;margin-top:28px}
   .portrait:not(:has(img,svg)){display:none}
   .portrait-wrap:has(.board){flex:none;width:100%}
-  .portrait-wrap:has(.board) .sticker{top:calc(min(18.5vw,96px) * .485 - 38px);right:auto;left:calc(min(18.5vw,96px) * 3.93 - 42px)}
-  .board{height:auto;margin-top:28px;font-size:14px}
+  .portrait-wrap:has(.board) .sticker{top:calc(min(18.5vw,96px) * .485);right:auto;left:calc(var(--gutter) + min(18.5vw,96px) * 3.93 - 42px)}
+  .board{order:1;height:auto;margin-top:28px;font-size:14px}
   .kb-cols{min-height:15em}
   .kb{height:auto}
   .kb-col{min-height:auto}

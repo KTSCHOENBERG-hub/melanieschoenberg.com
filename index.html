@@ -491,10 +491,16 @@ section{padding-top:var(--section)}
 .contact .lead{font-size:clamp(19px,1.9vw,23px);color:var(--soft);font-weight:500}
 .talk{display:block;width:fit-content;font-family:var(--display);text-transform:uppercase;font-size:clamp(48px,9vw,120px);line-height:.95;color:var(--ink);text-decoration:none;margin-top:8px;padding:0 .06em;background:linear-gradient(var(--accent),var(--accent)) 0 88%/100% .3em no-repeat;transition:color .18s ease,background-size .25s ease}
 .talk:hover{color:#6A3FA0;background-size:100% .42em}
-.reach{margin-top:clamp(24px,3vw,40px);padding-top:28px;border-top:1px solid var(--line)}
+.reach{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:clamp(24px,3vw,40px);padding-top:28px;border-top:1px solid var(--line)}
+.email-copy{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:6px 6px 6px 22px;border:1.5px solid var(--line);border-radius:999px;background:#F7F1FC}
+.email-addr{font-size:17px;font-weight:600;color:var(--ink);user-select:all;overflow-wrap:anywhere}
+.copy-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font:700 15px/1 var(--body);cursor:pointer;white-space:nowrap;transition:background-color .18s ease}
+.copy-btn:hover{background:#5EE9B0}
+.copy-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .email-pill{min-height:56px;padding:14px 36px;font-size:18px}
 .email-pill:hover{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .note{margin-top:12px;color:var(--soft);font-size:15px}
+.note:empty{margin:0}
 .looking{margin-top:22px;font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:none;color:#3A2A4F}
 footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);font-size:15px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
@@ -580,6 +586,9 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   .cred-degree{grid-template-columns:minmax(0,1fr)}
   .cred-skills{flex-direction:column;align-items:flex-start}
   .email-pill{width:100%}
+  .email-copy{display:flex;width:100%;flex-direction:column;align-items:stretch;gap:10px;padding:14px;border-radius:22px;text-align:center}
+  .email-addr{font-size:16px}
+  .copy-btn{justify-content:center;min-height:48px}
   .contact-panel{padding:24px 18px}
 }
 
@@ -999,7 +1008,12 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
     <p class="looking">Patients feel it when the team behind them falls behind. I make sure that doesn&rsquo;t happen. Five years in medical supply and a year of hospital rotations showed me how a late order or a missed follow-up reaches the bedside, so I build clear plans and see them through. I earned my degree while working full time. I&rsquo;ll bring that drive to your hospital, clinic or research team while I work toward medical school.</p>
     <div class="reach">
       <a class="btn btn-dark email-pill" href="mailto:melanieschoenberg@outlook.com?subject=Healthcare%20role">Email me</a>
+      <div class="email-copy">
+        <span class="email-addr" data-email>melanieschoenberg@outlook.com</span>
+        <button type="button" class="copy-btn" data-copy-email><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/></svg><span>Copy email</span></button>
+      </div>
     </div>
+    <p class="note" data-copy-note role="status" aria-live="polite"></p>
     </div>
   </section>
 </main>
@@ -1008,6 +1022,35 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   <div class="wrap foot"><span>&copy; 2026 Melanie Schoenberg. All rights reserved.</span><a class="text-link" href="#top">Back to top</a></div>
 </footer>
 
+<script>
+// Copy email: clipboard API, then a hidden-textarea fallback, then select the address so Cmd+C works.
+(function () {
+  var btn = document.querySelector('[data-copy-email]'), addr = document.querySelector('[data-email]'), note = document.querySelector('[data-copy-note]');
+  if (!btn || !addr) return;
+  var label = btn.querySelector('span'), email = addr.textContent.trim(), timer;
+  function done(ok) {
+    clearTimeout(timer);
+    if (ok) { label.textContent = 'Copied!'; note.textContent = 'Email address copied.'; }
+    else {
+      var r = document.createRange(); r.selectNodeContents(addr);
+      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      note.textContent = 'Address selected. Press Ctrl+C or Cmd+C to copy it.';
+    }
+    timer = setTimeout(function () { label.textContent = 'Copy email'; note.textContent = ''; }, 2500);
+  }
+  function fallback() {
+    var t = document.createElement('textarea'); t.value = email; t.setAttribute('readonly', '');
+    t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(t); return ok;
+  }
+  btn.addEventListener('click', function () {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(fallback()); });
+    } else done(fallback());
+  });
+})();
+</script>
 <script>
 // ER cases from the MCAT app: three patients
 (function () {

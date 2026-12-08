@@ -180,6 +180,30 @@ section{padding-top:var(--section)}
 .tl-certs{position:relative;margin-left:51.5%;width:max-content;display:grid;gap:5px}
 .tl-certs li{position:relative;padding-left:20px;font-size:13px;font-weight:600;line-height:1.25;color:var(--ink);white-space:nowrap}
 .tl-certs li::before{content:"";position:absolute;left:2px;top:.3em;width:9px;height:9px;transform:rotate(45deg);background:#22B07A;border-radius:2px}
+.vt-wrap{display:none}
+.vt-heads,.vt{display:grid;grid-template-columns:40px 1fr 1fr;gap:8px}
+.vt-heads{margin-bottom:10px}
+.vt-heads span{font-size:13px;font-weight:700;color:var(--soft)}
+.vt{position:relative;height:910px}
+.vt-axis{position:relative}
+.vt-axis span{position:absolute;left:0;transform:translateY(-50%);font-size:12.5px;font-weight:600;color:var(--soft)}
+.vt-grid{position:absolute;z-index:0;left:48px;right:0;top:0;bottom:0;pointer-events:none}
+.vt-grid i{position:absolute;left:0;right:0;height:1px;background:var(--line)}
+.vt-col{position:relative;z-index:1}
+.vt-bar{position:absolute;left:0;right:0;border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.vt-bar b{font-size:13.5px;font-weight:600;line-height:1.2}
+.vt-bar small{font-size:12px;line-height:1.3;opacity:.85;margin-top:3px}
+.vt-short{padding:4px 10px}
+.vt-short b{font-size:12px}
+.vt-gap{background:var(--card);border:1.5px dashed #B9A6D0;color:var(--soft);align-items:center;text-align:center;padding:4px}
+.vt-gap b{font-size:11.5px}
+.vt-next{border-bottom-left-radius:0;border-bottom-right-radius:0;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.vt-certs{position:absolute;left:0;right:0;padding:4px 2px 2px;background:var(--card)}
+.vt-certs p{font-size:11px;font-weight:700;color:var(--soft);margin-bottom:3px}
+.vt-certs li{position:relative;padding-left:14px;font-size:11.5px;font-weight:600;line-height:1.2;margin-bottom:3px;color:var(--ink)}
+.vt-certs li::before{content:"";position:absolute;left:1px;top:.32em;width:8px;height:8px;transform:rotate(45deg);background:#22B07A;border-radius:2px}
+.vt-now{position:absolute;z-index:2;left:48px;right:0;height:0;border-top:2px solid var(--ink)}
+.vt-now span{position:absolute;left:0;top:-11px;background:var(--ink);color:#fff;font-size:11px;font-weight:700;padding:3px 7px;border-radius:99px}
 .tl-years{position:relative;height:26px;margin-top:6px}
 .tl-years span{position:absolute;top:4px;transform:translateX(-50%);font-size:13px;font-weight:600;color:var(--soft)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -578,7 +602,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   .jobs > li{padding-left:44px}
   .jobs > li::before{left:14px;width:12px;height:12px}
   .tl{padding:20px 18px}
-  .tl-hint{display:block}
+  .tl-hint,.tl-scroll{display:none}
+  .vt-wrap{display:block}
   .job .when{padding-top:0}
   .job .what{grid-column:1}
   .results{grid-column:1;gap:14px 28px}
@@ -768,6 +793,26 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
     <figure class="tl" aria-labelledby="tl-cap">
       <figcaption id="tl-cap" class="tl-cap"><b>Working full time, all the way through school.</b> Melanie earned her degree with Dean&rsquo;s List honors and the National Society of Leadership and Success while holding a full-time job.</figcaption>
       <p class="tl-hint" aria-hidden="true">Swipe the chart to see 2019 to 2029.</p>
+      <div class="vt-wrap">
+        <div class="vt-heads" aria-hidden="true"><span></span><span>Work</span><span>School</span></div>
+        <div class="vt">
+          <div class="vt-axis" aria-hidden="true"><span style="top:50px">2020</span><span style="top:150px">2021</span><span style="top:250px">2022</span><span style="top:350px">2023</span><span style="top:450px">2024</span><span style="top:550px">2025</span><span style="top:650px">2026</span><span style="top:750px">2027</span><span style="top:850px">2028</span></div>
+          <div class="vt-grid" aria-hidden="true"><i style="top:50px"></i><i style="top:150px"></i><i style="top:250px"></i><i style="top:350px"></i><i style="top:450px"></i><i style="top:550px"></i><i style="top:650px"></i><i style="top:750px"></i><i style="top:850px"></i></div>
+          <div class="vt-col">
+            <div class="vt-bar tl-work vt-short" style="top:25px;height:46px"><b>Marketing Coordinator</b></div>
+            <div class="vt-bar vt-gap" style="top:75px;height:46px"><b>COVID layoff</b></div>
+            <div class="vt-bar tl-work" style="top:125px;height:371px"><b>Customer Service &amp; Social Media Manager</b><small>Pharma Supply, 2020 to 2024</small></div>
+            <div class="vt-bar tl-work" style="top:500px;height:239px"><b>Project Manager</b><small>Forbes Hospitality, 2024 to now</small></div>
+            <div class="vt-bar tl-hire vt-next" style="top:747px;height:159px"><b>Working for you</b><small>Your healthcare team, next</small></div>
+          </div>
+          <div class="vt-col">
+            <div class="vt-bar tl-school" style="top:150px;height:436px"><b>Bachelor of Business Administration</b><small>Florida Atlantic University, Dean&rsquo;s List</small></div>
+            <div class="vt-certs" style="top:590px"><p>2025 certifications</p><ul><li>Project Management Professional Certificate</li><li>Certified ScrumMaster</li><li>CompTIA Cybersecurity</li></ul></div>
+            <div class="vt-bar tl-school vt-next" style="top:747px;height:159px"><b>Pre-med prerequisites</b><small>In progress now</small></div>
+          </div>
+          <div class="vt-now" style="top:745px" aria-hidden="true"><span>Now</span></div>
+        </div>
+      </div>
       <div class="tl-scroll">
         <div class="tl-chart">
           <div class="tl-grid" aria-hidden="true"><i style="left:5.00%"></i><i style="left:15.00%"></i><i style="left:25.00%"></i><i style="left:35.00%"></i><i style="left:45.00%"></i><i style="left:55.00%"></i><i style="left:65.00%"></i><i style="left:75.00%"></i><i style="left:85.00%"></i><i style="left:95.00%"></i></div>
@@ -896,7 +941,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
           <h3 class="pc-title">Built a Custom, High-Performance PC</h3>
           <p>When I&rsquo;m not working or studying, I love to tinker, so I built my own state-of-the-art PC from scratch. I chose every part around an AMD Ryzen 7 9800X3D processor and an NVIDIA GeForce RTX 5080 graphics card, then assembled, configured and tested it myself. Fitting the liquid cooling and wiring took patience and careful step-by-step work, the same way I approach every project. The glass side panel is even a touchscreen that runs games, including fishing.</p>
           <ul class="chips" aria-label="Skills used">
-            <li class="chip">PC hardware</li><li class="chip">Liquid cooling</li><li class="chip">Custom lighting</li>
+            <li class="chip">Hands-on problem solving</li><li class="chip">Learning by building</li>
           </ul>
           <div class="pc-steps">
             <h4>How I ran it like a project</h4>

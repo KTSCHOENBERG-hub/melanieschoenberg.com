@@ -64,7 +64,7 @@ ul,ol{padding:0;list-style:none}
 :root{--top-h:72px;--mq-h:60px}
 .hero{min-height:calc(100vh - var(--top-h) - var(--mq-h));min-height:calc(100svh - var(--top-h) - var(--mq-h));display:flex;flex-direction:column;justify-content:center;padding-top:8px;padding-bottom:clamp(20px,3vh,36px)}
 .hero + .marquee{margin-top:0}
-.hero-top{--name-fs:clamp(50px,min(13.6vw,20vh,calc((min(100vw - 80px,1200px) - 344px) / 4.7)),212px);display:flex;align-items:flex-end;justify-content:space-between;gap:clamp(24px,4vw,64px);margin-top:clamp(8px,2vw,24px)}
+.hero-top{--name-fs:clamp(50px,min(13.6vw,20vh,calc((min(100vw - 80px,1200px) - 480px) / 4.7)),212px);display:flex;align-items:flex-end;justify-content:space-between;gap:clamp(24px,4vw,64px);margin-top:clamp(8px,2vw,24px)}
 .name{font-family:var(--display);font-weight:400;font-size:var(--name-fs);line-height:.92;text-transform:uppercase;letter-spacing:0}
 .name .line{display:block;overflow:hidden;padding-top:.08em}
 .name .line > span{display:block}
@@ -77,9 +77,9 @@ ul,ol{padding:0;list-style:none}
 .pitch{margin-top:12px;font-size:clamp(19px,1.75vw,24px);font-weight:500;line-height:1.35}
 .actions{display:flex;flex-wrap:wrap;gap:12px;flex:none}
 .portrait img{width:100%;height:100%;object-fit:cover;display:block}
-.portrait-wrap:has(.board){flex:1 1 auto;max-width:460px;min-width:0}
+.portrait-wrap:has(.board){flex:1 1 auto;max-width:520px;min-width:0}
 .portrait-wrap:has(.board) .sticker{top:calc(-1 * clamp(52px,4.6vw,68px));right:calc(-1 * clamp(14px,1.6vw,28px));left:auto}
-.board{height:calc(var(--name-fs) * 1.9);width:100%;font-size:clamp(11px,calc(var(--name-fs) * .072),15px)}
+.board{height:max(calc(var(--name-fs) * 1.9),23em);width:100%;font-size:clamp(11px,calc(var(--name-fs) * .072),15px)}
 .kb{height:100%;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.1em 1em 1em}
 .kb-head{display:flex;align-items:baseline;gap:.8em;padding-right:4.6em}
 .kb-title{font-weight:700;font-size:1.08em}
@@ -545,6 +545,9 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   .portrait-wrap:has(.board) .sticker{top:-38px;right:0}
   .board{height:auto;margin-top:28px;font-size:14px}
   .kb-cols{min-height:15em}
+  .kb{height:auto}
+  .kb-col{min-height:auto}
+  .kb-col ul{flex:none}
   .kb-head{padding-right:0}
   .kb-bar{margin-right:0}
   .builds{grid-template-columns:minmax(0,1fr);gap:14px}

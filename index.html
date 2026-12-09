@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Melanie Schoenberg, Project Manager</title>
-<meta name="claude:search" content="Personal résumé website for Melanie Schoenberg, a Project Manager and pre-med student looking for a full-time role in Orlando, preferably in healthcare. A dark plum and mint one-page portfolio with an interactive look at the custom PC she built.">
-<meta name="description" content="Melanie Schoenberg is a Project Manager and pre-med student, with about 5 years in the medical supply industry and hospital clinical rotations. Competencies, education, experience, a personal project and contact details.">
+<meta name="claude:search" content="Personal résumé website for Melanie Schoenberg, a Project Manager and pre-med student looking for a full-time role in Orlando, preferably in healthcare. A dark plum and mint one-page portfolio with an interactive ER patient case from the MCAT test prep app she is building.">
+<meta name="description" content="Melanie Schoenberg is a Project Manager and pre-med student, with about 5 years in the medical supply industry and hospital clinical rotations. Competencies, education, experience, personal projects and contact details.">
 <meta name="theme-color" content="#1E0F2E">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -633,7 +633,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
       <li><a href="#competencies">Core Competencies</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#experience">Work Experience</a></li>
-      <li><a href="#builds">Personal Project</a></li>
+      <li><a href="#builds">Personal Projects</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -874,10 +874,11 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   </div></section>
 
   <section id="builds" class="wrap">
-    <div class="sec-head"><h2>Personal Project <span class="h2-aside">(because I enjoy learning)</span></h2></div>
+    <div class="sec-head"><h2>Personal Projects <span class="h2-aside">(because I enjoy learning)</span></h2></div>
     <div class="builds">
       <article class="build build-pc">
         <div class="pc-text">
+          <div class="proj-tag"><span class="proj-num">Personal Project 1</span></div>
           <h3 class="pc-title">Built a Custom, High-Performance PC</h3>
           <p>When I&rsquo;m not working or studying, I love to tinker, so I built my own state-of-the-art PC from scratch. I chose every part around an AMD Ryzen 7 9800X3D processor and an NVIDIA GeForce RTX 5080 graphics card, then assembled, configured and tested it myself. Fitting the liquid cooling and wiring took patience and careful step-by-step work, the same way I approach every project. The glass side panel is even a touchscreen that runs games, including fishing.</p>
           <ul class="chips" aria-label="Skills used">
@@ -985,6 +986,67 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
           <p class="pc-part-note" data-part-note aria-live="polite"></p>
         </figure>
       </article>
+      <article class="build build-main">
+        <div class="mcat-info">
+          <div class="proj-tag"><span class="proj-num">Personal Project 2</span></div>
+          <h3>MCAT Test Prep</h3>
+          <p>I&rsquo;m currently building an interactive study tool that helps pre-med students like me get ready for the MCAT on a busy schedule, so stay tuned! It will have courses for every subject, practice tests, adaptive flashcards, hands-on labs and ER patient cases like the one here, all in a study plan built around each student&rsquo;s test date. I own it end to end, from the product concept and feature roadmap through development.</p>
+          <div class="chip-row">
+          <ul class="chips" aria-label="Skills used">
+            <li class="chip">Driving innovation</li><li class="chip">Creating dynamic tools for students</li>
+          </ul>
+          <button type="button" class="try-it" data-er-try>Try it<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button>
+          </div>
+        </div>
+        <div class="lab er" data-er>
+          <div class="lab-top">
+            <div class="er-cases" role="group" aria-label="Choose a case">
+              <button type="button" data-er-case aria-pressed="true">Case 1</button><button type="button" data-er-case aria-pressed="false">Case 2</button><button type="button" data-er-case aria-pressed="false">Case 3</button>
+            </div>
+            <span class="er-status" data-er-status>Waiting</span>
+          </div>
+          <div class="er-pt">
+            <p class="er-name" data-er-name>Priya, 24 <span>walked in with a friend</span></p>
+            <p class="er-cc" data-er-cc>&ldquo;Itchy rash and trouble breathing after dinner&rdquo;</p>
+          </div>
+          <div class="er-intro" data-er-intro>
+            <p class="er-intro-lead" data-er-lead>You&rsquo;re the ER doctor. Make 4 quick decisions to treat Priya.</p>
+            <p class="er-intro-sub" data-er-sub>Pick an answer at each step. Her vitals get worse while you decide, and a wrong pick costs time. It takes about a minute.</p>
+            <button type="button" class="btn er-go er-start" data-er-go>Start the case</button>
+          </div>
+          <div class="er-play" data-er-play hidden>
+            <div class="er-body">
+              <div class="er-monitor" data-er-monitor role="group" aria-label="Patient monitor">
+                <div class="er-ecg" aria-hidden="true"><svg viewBox="0 0 800 40" preserveAspectRatio="none" focusable="false"><path d="M0 24 L30 24 Q34 20 38 24 L44 24 L47 28 L51 4 L55 34 L58 24 L66 24 Q73 16 80 24 L100 24 L130 24 Q134 20 138 24 L144 24 L147 28 L151 4 L155 34 L158 24 L166 24 Q173 16 180 24 L200 24 L230 24 Q234 20 238 24 L244 24 L247 28 L251 4 L255 34 L258 24 L266 24 Q273 16 280 24 L300 24 L330 24 Q334 20 338 24 L344 24 L347 28 L351 4 L355 34 L358 24 L366 24 Q373 16 380 24 L400 24 L430 24 Q434 20 438 24 L444 24 L447 28 L451 4 L455 34 L458 24 L466 24 Q473 16 480 24 L500 24 L530 24 Q534 20 538 24 L544 24 L547 28 L551 4 L555 34 L558 24 L566 24 Q573 16 580 24 L600 24 L630 24 Q634 20 638 24 L644 24 L647 28 L651 4 L655 34 L658 24 L666 24 Q673 16 680 24 L700 24 L730 24 Q734 20 738 24 L744 24 L747 28 L751 4 L755 34 L758 24 L766 24 Q773 16 780 24 L800 24"/></svg></div>
+                <dl class="er-vitals">
+                  <div><dt>Heart rate</dt><dd><b data-v="hr">--</b>bpm</dd></div>
+                  <div><dt>Oxygen</dt><dd><b data-v="ox">--</b>%</dd></div>
+                  <div><dt>Blood pressure</dt><dd><b data-v="bp">--</b></dd></div>
+                  <div><dt>Breathing</dt><dd><b data-v="rr">--</b>/min</dd></div>
+                </dl>
+                <div class="er-off" data-er-off><span class="er-off-pill">Click an answer to start</span></div>
+              </div>
+              <div class="er-side">
+                <ol class="lab-steps er-steps" data-er-steps aria-label="Case steps">
+                  <li>Stabilize her</li>
+                  <li>Give the right drug first</li>
+                  <li>Name the diagnosis</li>
+                  <li>Decide where she goes</li>
+                </ol>
+                <p class="er-clock" data-er-clock>Minute 0 in the ER</p>
+              </div>
+            </div>
+            <div class="er-ask" data-er-ask>
+              <p class="er-stepno" data-er-stepno>Step 1 of 4</p>
+              <p class="lab-q er-q" data-er-q></p>
+              <div class="lab-opts er-opts" data-er-opts role="group" aria-label="Answer choices"></div>
+              <p class="er-msg" data-er-msg aria-live="polite"></p>
+              <button type="button" class="btn er-go er-next" data-er-next hidden>Next step</button>
+              <button type="button" class="btn er-go er-next" data-er-again hidden>Next case</button>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -1038,6 +1100,217 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
       navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(fallback()); });
     } else done(fallback());
   });
+})();
+</script>
+<script>
+// ER cases from the MCAT app: three patients
+(function () {
+  var root = document.querySelector('[data-er]'); if (!root) return;
+  var $ = function (q) { return root.querySelector(q); };
+  var pill = $('[data-er-status]'), mon = $('[data-er-monitor]'), ecg = $('.er-ecg svg'),
+      steps = root.querySelectorAll('[data-er-steps] li'), q = $('[data-er-q]'), stepno = $('[data-er-stepno]'),
+      opts = $('[data-er-opts]'), msg = $('[data-er-msg]'), go = $('[data-er-go]'), again = $('[data-er-again]'),
+      next = $('[data-er-next]'), intro = $('[data-er-intro]'), play = $('[data-er-play]'), clock = $('[data-er-clock]'),
+      nameEl = $('[data-er-name]'), ccEl = $('[data-er-cc]'), leadEl = $('[data-er-lead]'), subEl = $('[data-er-sub]'),
+      tabs = root.querySelectorAll('[data-er-case]'),
+      out = { hr: $('[data-v="hr"]'), ox: $('[data-v="ox"]'), bp: $('[data-v="bp"]'), rr: $('[data-v="rr"]') };
+
+  var STEP = { hr: 4, ox: 1, sys: 4, dia: 3, rr: 2 };
+
+  // Each stage: question, then [label, right?, feedback]. Order is mixed so the right answer moves around.
+  var CASES = [
+    { who: 'Priya, 24', arrive: 'walked in with a friend', cc: '“Itchy rash and trouble breathing after dinner”',
+      first: 'Priya', her: 'Her', she: 'she',
+      start: { hr: 120, ox: 93, sys: 90, dia: 56, rr: 25 }, mid: { hr: 104, ox: 96, sys: 106, dia: 66, rr: 20 }, calm: { hr: 90, ox: 98, sys: 116, dia: 74, rr: 16 },
+      end: 'Anaphylaxis can return hours later, so she is watched, then sent home with an epinephrine auto-injector.',
+      stages: [
+        { q: 'Her lips are swelling and she is wheezing. What do you do first?', o: [
+          ['Send her for a chest X-ray', 0, 'An X-ray takes time she doesn’t have. Get her on the monitor first.'],
+          ['Monitor, oxygen and an IV line', 1, 'Monitor on. Her friend says the pad thai had peanuts. Her blood pressure is low and her oxygen is falling.'],
+          ['Have her wait for a room', 0, 'She can’t wait. Swelling lips and wheezing can close off her airway.'] ] },
+        { q: 'Hives, wheezing and low blood pressure soon after peanuts. Which drug goes in first?', o: [
+          ['Benadryl through the IV', 0, 'It eases the itch, but it won’t open her airway or raise her blood pressure. Something else comes first.'],
+          ['Steroids through the IV', 0, 'Steroids take hours to work. She needs a drug that works in minutes.'],
+          ['Epinephrine 0.5 mg into the thigh muscle', 1, 'Epinephrine opens her airway and raises her blood pressure within minutes. Watch her numbers improve.'] ] },
+        { q: 'Her breathing is easing. What is the diagnosis?', o: [
+          ['Anaphylaxis', 1, 'Anaphylaxis is a severe, whole-body allergic reaction, here to peanuts.'],
+          ['Asthma attack', 0, 'Asthma explains the wheezing, but not the hives, swollen lips and low blood pressure.'],
+          ['Panic attack', 0, 'Panic can’t cause hives or drop her blood pressure. This is her immune system.'] ] },
+        { q: 'She feels much better. Where does she go?', o: [
+          ['Home now, since she feels better', 0, 'A reaction can come back hours later, even without more peanuts.'],
+          ['A breathing tube and the ICU', 0, 'Her airway opened with epinephrine, so she can breathe on her own.'],
+          ['Stay for observation for several hours', 1, ''] ] }
+      ] },
+    { who: 'Walter, 58', arrive: 'brought in by ambulance', cc: '“It feels like an elephant is sitting on my chest”',
+      first: 'Walter', her: 'His', she: 'he',
+      start: { hr: 110, ox: 93, sys: 118, dia: 76, rr: 24 }, mid: { hr: 94, ox: 96, sys: 126, dia: 80, rr: 19 }, calm: { hr: 82, ox: 98, sys: 130, dia: 82, rr: 16 },
+      end: 'A cardiologist opens the blocked artery with a stent. The goal is to do it within 90 minutes of arrival.',
+      stages: [
+        { q: 'He grabbed his chest carrying boxes upstairs. He is pale and sweaty. What do you do first?', o: [
+          ['Get an ECG and put him on the monitor', 1, 'Monitor on. The ECG shows ST elevation: one of his heart’s arteries is blocked.'],
+          ['Order a chest X-ray', 0, 'An X-ray won’t show a heart attack. The ECG is the test that can’t wait.'],
+          ['Give him something for heartburn', 0, 'Chest pain with sweating during exertion is his heart until proven otherwise.'] ] },
+        { q: 'A clot is blocking a heart artery. Which drug goes in first?', o: [
+          ['Morphine for the pain', 0, 'Pain relief can wait. The clot is the problem, so the first drug has to fight it.'],
+          ['Aspirin 325 mg, chewed', 1, 'Aspirin keeps the clot from growing. Chewing it gets it into his blood faster.'],
+          ['Ibuprofen for the pain', 0, 'Ibuprofen can harm the heart during a heart attack. He needs a drug that fights the clot.'] ] },
+        { q: 'His pain is easing a little. What is the diagnosis?', o: [
+          ['A pulled chest muscle', 0, 'A strain doesn’t cause sweating, a racing heart and ST elevation on the ECG.'],
+          ['Panic attack', 0, 'Panic doesn’t change the ECG. This is his heart muscle running out of oxygen.'],
+          ['Heart attack (STEMI)', 1, 'A blocked artery is starving part of his heart muscle of oxygen.'] ] },
+        { q: 'The cardiologist is on the phone. Where does he go?', o: [
+          ['The cath lab now to open the artery', 1, ''],
+          ['A regular bed, recheck in the morning', 0, 'Every minute the artery stays blocked, more heart muscle dies.'],
+          ['Home with a stress test next week', 0, 'Far too risky. He is having a heart attack right now.'] ] }
+      ] },
+    { who: 'Jasmine, 22', arrive: 'walked in with her roommate', cc: '“I ran out… of my inhaler… two days ago”',
+      first: 'Jasmine', her: 'Her', she: 'she',
+      start: { hr: 122, ox: 91, sys: 128, dia: 80, rr: 30 }, mid: { hr: 106, ox: 95, sys: 124, dia: 78, rr: 22 }, calm: { hr: 94, ox: 97, sys: 120, dia: 76, rr: 18 },
+      end: 'She goes home on a few days of steroids, with a refilled inhaler and an asthma action plan.',
+      stages: [
+        { q: 'She is wheezing and can only say a few words at a time. What do you do first?', o: [
+          ['Have her lie flat to rest', 0, 'Lying flat makes it harder to breathe. Sit her up.'],
+          ['Send her for a chest X-ray', 0, 'An X-ray takes time she doesn’t have. Get her on the monitor and oxygen first.'],
+          ['Monitor, oxygen and sit her upright', 1, 'Monitor on. Her oxygen is low and she is breathing fast, working hard to move air.'] ] },
+        { q: 'Her airways are clamped tight. Which drug goes in first?', o: [
+          ['Albuterol through a nebulizer', 1, 'Albuterol relaxes the airways within minutes. Listen: the wheeze is easing.'],
+          ['Antibiotics through the IV', 0, 'Her cold is most likely a virus, and antibiotics won’t open her airways.'],
+          ['Cough syrup', 0, 'Cough syrup won’t touch this. Her airways need to open now.'] ] },
+        { q: 'She can talk in full sentences again. What is the diagnosis?', o: [
+          ['Pneumonia', 0, 'Pneumonia usually brings a high fever and crackles, not this tight, whistling wheeze.'],
+          ['Severe asthma attack', 1, 'A cold set off her asthma, and without her inhaler her airways clamped down.'],
+          ['Anxiety attack', 0, 'Her low oxygen and loud wheeze come from her lungs, not anxiety.'] ] },
+        { q: 'She feels much better. Where does she go?', o: [
+          ['Home right away', 0, 'A bad attack can tighten up again once the first treatment wears off.'],
+          ['Stay a few hours to make sure it holds', 1, ''],
+          ['A breathing tube and the ICU', 0, 'She is improving with treatment and breathing on her own.'] ] }
+      ] }
+  ];
+
+  var ICON = {
+    ok: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>',
+    bad: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg>'
+  };
+
+  var cur = 0, C = CASES[0], odd = false, v, stage, minute, timer = null, phase, target, done, beat = 0, onScreen = true, nextStage = 0;
+
+  function copy(o) { var c = {}; for (var k in o) c[k] = o[k]; return c; }
+  function reached() { for (var k in target) if (v[k] !== target[k]) return false; return true; }
+  function worsen(n) {
+    while (n--) {
+      odd = !odd;
+      v.hr = Math.min(146, v.hr + 1); v.sys = Math.max(68, v.sys - 1);
+      if (odd) { v.ox = Math.max(83, v.ox - 1); v.dia = Math.max(40, v.dia - 1); v.rr = Math.min(36, v.rr + 1); }
+    }
+  }
+  function toward() {
+    for (var k in target) { var d = target[k] - v[k]; v[k] += Math.max(-STEP[k], Math.min(STEP[k], d)); }
+  }
+  function tone() {
+    if (phase === 'worse') return (v.ox <= 88 || v.sys < 80) ? ['crit', 'Critical'] : ['worse', 'Getting worse'];
+    return done && reached() ? ['good', 'Stable'] : ['good', 'Improving'];
+  }
+  function say(title, text, kind) {
+    msg.className = 'er-msg' + (kind ? ' ' + kind : '');
+    if (!title) { msg.innerHTML = ''; return; }
+    msg.innerHTML = '<span class="er-mark">' + ICON[kind] + '</span><span><b class="er-msg-title"></b><span class="er-msg-text"></span></span>';
+    msg.querySelector('.er-msg-title').textContent = title;
+    msg.querySelector('.er-msg-text').textContent = text;
+  }
+  function render() {
+    var on = mon.classList.contains('on');
+    out.hr.textContent = on ? v.hr : '--';
+    out.ox.textContent = on ? v.ox : '--';
+    out.bp.textContent = on ? v.sys + '/' + v.dia : '--';
+    out.rr.textContent = on ? v.rr : '--';
+    out.hr.classList.toggle('bad', on && v.hr > 120);
+    out.ox.classList.toggle('bad', on && v.ox < 92);
+    out.bp.classList.toggle('bad', on && v.sys < 90);
+    out.rr.classList.toggle('bad', on && v.rr > 24);
+    if (Math.abs(v.hr - beat) >= 6) { beat = v.hr; ecg.style.animationDuration = (240 / v.hr).toFixed(2) + 's'; }
+    var t = tone(); pill.textContent = t[1]; pill.setAttribute('data-tone', t[0]); mon.setAttribute('data-tone', t[0]);
+    clock.textContent = 'Minute ' + minute + ' in the ER';
+    steps.forEach(function (li, i) { li.className = i < stage ? 'is-done' : (i === stage ? 'is-now' : ''); });
+  }
+  function tick() {
+    if (!onScreen || document.hidden) return;
+    if (!done) minute++;
+    if (phase === 'worse') worsen(1); else toward();
+    render();
+    if (done && reached()) { clearInterval(timer); timer = null; render(); }
+  }
+  function show(i, focus) {
+    stage = i; next.hidden = true; say(''); stepno.textContent = 'Step ' + (i + 1) + ' of 4: pick one';
+    q.textContent = C.stages[i].q; opts.innerHTML = '';
+    var settled = false;
+    C.stages[i].o.forEach(function (o) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'lab-opt'; b.textContent = o[0];
+      b.addEventListener('click', function () {
+        if (settled) return;
+        if (o[1]) {
+          settled = true; b.classList.add('is-right');
+          [].forEach.call(opts.children, function (x) { x.disabled = true; });
+          if (i === 0) mon.classList.add('on');
+          if (i === 1) { phase = 'better'; target = C.mid; }
+          if (i === 3) {
+            target = C.calm; done = true; stage = 4; render();
+            stepno.textContent = 'Case solved';
+            say('Correct. Case solved!', 'You saved ' + C.first + ' at minute ' + minute + '. ' + C.end, 'ok');
+            again.textContent = 'Next case: ' + CASES[(cur + 1) % CASES.length].who;
+            again.hidden = false;
+            return;
+          }
+          say('Correct', o[2], 'ok'); render();
+          nextStage = i + 1; next.hidden = false; next.focus({ preventScroll: true });
+        } else {
+          b.classList.add('is-wrong'); b.disabled = true;
+          say('Not quite', o[2] + ' That cost 2 minutes. Pick another answer.', 'bad');
+          minute += 2; if (phase === 'worse') worsen(2); render();
+        }
+      });
+      opts.appendChild(b);
+    });
+    if (focus && opts.firstChild) opts.firstChild.focus({ preventScroll: true });
+  }
+  function load(n) {
+    if (timer) { clearInterval(timer); timer = null; }
+    cur = n; C = CASES[n];
+    tabs.forEach(function (t, i) { t.setAttribute('aria-pressed', i === n ? 'true' : 'false'); });
+    nameEl.innerHTML = ''; nameEl.appendChild(document.createTextNode(C.who + ' '));
+    var sp = document.createElement('span'); sp.textContent = C.arrive; nameEl.appendChild(sp);
+    ccEl.textContent = C.cc;
+    leadEl.textContent = 'You’re the ER doctor. Make 4 quick decisions to treat ' + C.first + '.';
+    subEl.textContent = 'Pick an answer at each step. ' + C.her + ' vitals get worse while you decide, and a wrong pick costs time. It takes about a minute.';
+    var pro = C.she === 'he' ? ['him', 'he'] : ['her', 'she'];
+    var labels = ['Stabilize ' + pro[0], 'Give the right drug first', 'Name the diagnosis', 'Decide where ' + pro[1] + ' goes'];
+    steps.forEach(function (li, i) { li.textContent = labels[i]; li.className = ''; });
+    intro.hidden = false; play.hidden = true;
+    pill.textContent = 'Waiting'; pill.removeAttribute('data-tone');
+  }
+  function start() {
+    v = copy(C.start); minute = 0; phase = 'worse'; target = C.mid; done = false; beat = 0; odd = false;
+    intro.hidden = true; play.hidden = false; again.hidden = true; next.hidden = true;
+    mon.classList.remove('on');
+    say('');
+    if (timer) clearInterval(timer);
+    timer = setInterval(tick, 1300);
+    show(0, true); render();
+  }
+
+  tabs.forEach(function (t, i) { t.addEventListener('click', function () { load(i); }); });
+  next.addEventListener('click', function () { show(nextStage, true); render(); });
+  go.addEventListener('click', start);
+  again.addEventListener('click', function () { load((cur + 1) % CASES.length); start(); });
+  var tryBtn = document.querySelector('[data-er-try]');
+  if (tryBtn) tryBtn.addEventListener('click', function () {
+    if (play.hidden) start(); else if (opts.firstChild && !opts.firstChild.disabled) opts.firstChild.focus({ preventScroll: true });
+    var r = root.getBoundingClientRect();
+    if (r.top < 0 || r.bottom > window.innerHeight) root.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) { onScreen = e[0].isIntersecting; }).observe(root);
+  }
+  load(0);
 })();
 </script>
 <script>

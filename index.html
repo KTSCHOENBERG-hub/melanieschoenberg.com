@@ -350,7 +350,7 @@ section{padding-top:var(--section)}
 .er-vitals b{font-size:clamp(22px,2.1vw,28px);font-weight:700;line-height:1.1;color:#F3ECFA;margin-right:3px;transition:color .3s ease}
 .er-vitals b.bad{color:#F7A8BE}
 .build .er-off{position:absolute;inset:0;margin:0;max-width:none;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#0E0717;color:#DDD2EA;font-size:15px;font-weight:600;line-height:1.4;transition:opacity .35s ease}
-.er-off-pill{display:inline-block;padding:9px 18px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-size:15px;font-weight:700;line-height:1.2}
+.er-off-pill{display:inline-block;padding:9px 18px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-size:15px;font-weight:700;line-height:1.2;text-align:center;text-wrap:balance}
 .er-monitor.on .er-off{opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s .35s}
 .er-steps{margin-top:0}
 .build .er-clock{margin:14px 0 0;max-width:none;font-size:13.5px;color:#BBA9CF;font-variant-numeric:tabular-nums}
@@ -1024,7 +1024,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
                   <div><dt>Blood pressure</dt><dd><b data-v="bp">--</b></dd></div>
                   <div><dt>Breathing</dt><dd><b data-v="rr">--</b>/min</dd></div>
                 </dl>
-                <div class="er-off" data-er-off><span class="er-off-pill">Click an answer to start</span></div>
+                <div class="er-off" data-er-off><span class="er-off-pill">Click an answer below to start</span></div>
               </div>
               <div class="er-side">
                 <ol class="lab-steps er-steps" data-er-steps aria-label="Case steps">

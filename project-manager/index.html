@@ -1654,16 +1654,44 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
     noteBox.classList.toggle('is-risk', c.risk > 0);
     prev.disabled = week <= 1; next.disabled = week >= W;
   }
-  function stop() { clearInterval(timer); timer = null; play.textContent = 'Play'; }
   function go(n) { week = Math.max(1, Math.min(W, n)); render(); }
+  // Plays on its own once the card is on screen and loops. Pausing, or using
+  // the arrows, hands control to the visitor and stops the auto-play.
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var userStopped = reduce, inView = false, started = false;
+  function setBtn() {
+    var on = !!timer;
+    play.textContent = on ? 'Pause' : 'Play';
+    play.setAttribute('aria-label', on ? 'Pause the dashboard' : 'Play the dashboard');
+  }
+  function tick() {
+    if (week >= W) { go(1); } else { go(week + 1); }
+    timer = setTimeout(tick, week >= W ? 3200 : 1400);
+  }
+  function start() { if (timer) return; timer = setTimeout(tick, 1400); setBtn(); }
+  function halt() { clearTimeout(timer); timer = null; setBtn(); }
+  function stop() { userStopped = true; halt(); }
   prev.addEventListener('click', function () { stop(); go(week - 1); });
   next.addEventListener('click', function () { stop(); go(week + 1); });
   play.addEventListener('click', function () {
     if (timer) { stop(); return; }
+    userStopped = false;
     if (week >= W) go(1);
-    play.textContent = 'Pause';
-    timer = setInterval(function () { if (week >= W) { stop(); return; } go(week + 1); }, 1300);
+    start();
   });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      inView = es[0].isIntersecting;
+      if (inView && !userStopped) {
+        if (!started) { started = true; go(1); }
+        start();
+      } else if (!inView) { halt(); }
+    }, { threshold: 0.35 }).observe(root);
+  } else if (!reduce) { go(1); start(); }
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) halt(); else if (inView && !userStopped) start();
+  });
+  setBtn();
   render();
 })();
 </script>

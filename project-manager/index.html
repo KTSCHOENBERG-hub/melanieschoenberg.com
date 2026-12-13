@@ -484,13 +484,17 @@ section{padding-top:var(--section)}
 .btn[disabled]{opacity:.5;cursor:default}
 
 /* Credentials */
-.comp-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comp-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .comp-group{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,2.4vw,30px)}
 .comp-group h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(24px,2.2vw,30px);line-height:1;color:#3D2260;padding-bottom:14px;margin-bottom:4px;border-bottom:3px solid var(--accent)}
 .comp-group li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:clamp(16px,1.3vw,18px);line-height:1.3;color:#3D2260}
 .comp-group li:last-child{border-bottom:0;padding-bottom:0}
 .comp-group li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#2FBF85}
 @media (max-width:900px){.comp-groups{grid-template-columns:1fr}}
+.comp-group li{align-items:flex-start}
+.comp-group li::before{margin-top:.5em}
+.comp-group li b{display:block;font-weight:700}
+.comp-group li small{display:block;margin-top:4px;font-weight:500;font-size:15.5px;line-height:1.45;color:#6A5785}
 .creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .cred{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,2.4vw,30px);display:flex;flex-direction:column;gap:8px}
 .cred h3{font-size:clamp(19px,1.6vw,22px);font-weight:600;line-height:1.25;letter-spacing:-0.01em}
@@ -551,6 +555,58 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   .track li{padding:8px 0}
 }
 
+/* Project 3: sample project dashboard */
+.build-dash{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px clamp(32px,4vw,64px);align-items:center;min-height:0;background:#2E1945;border:1.5px solid #5A4178}
+.dash-info{display:flex;flex-direction:column;align-items:flex-start}
+.dash-info h3{margin-top:0;padding-top:16px}
+.dash-info p + p{margin-top:12px}
+.dash{width:100%;background:#160A24;border:1px solid #47305F;border-radius:22px;padding:clamp(18px,2.2vw,26px);color:#F3ECFA;box-shadow:0 18px 40px -24px rgba(0,0,0,.6)}
+.dash-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
+.dash-name{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.dash-name b{font-size:18px;font-weight:700}
+.dash-sample{font-size:13px;font-weight:600;color:#BBA9CF;border:1px solid #5E4C75;border-radius:999px;padding:2px 10px}
+.dash-ctl{display:flex;align-items:center;gap:6px}
+.dash-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;border:1.5px solid #47305F;background:rgba(255,255,255,.04);color:#F3ECFA;cursor:pointer;transition:border-color .18s ease}
+.dash-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.dash-btn:hover:not(:disabled){border-color:var(--accent)}
+.dash-btn:disabled{opacity:.35;cursor:default}
+.dash-week{min-width:92px;text-align:center;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.dash-play{min-height:44px;padding:8px 18px;margin-left:4px;border-radius:999px;border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);font:700 15px/1 var(--body);cursor:pointer}
+.dash-play:hover{filter:brightness(1.06)}
+.dash-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0 0}
+.dash-kpis div{background:rgba(255,255,255,.05);border:1px solid #3A2652;border-radius:14px;padding:10px 12px}
+.dash-kpis dt{font-size:13px;font-weight:600;color:#BBA9CF}
+.dash-kpis dd{margin:2px 0 0;font-size:14px;color:#DDD2EA}
+.dash-kpis b{font-size:24px;font-weight:700;color:#F3ECFA;font-variant-numeric:tabular-nums;margin-right:2px}
+.dash-kpis div:nth-child(3).has-risk{border-color:#F7A8BE;background:rgba(247,168,190,.1)}
+.dash-overall{display:grid;grid-template-columns:auto auto;justify-content:space-between;align-items:baseline;gap:6px 12px;margin-top:16px;font-size:14px;font-weight:600;color:#BBA9CF}
+.dash-overall b{color:#F3ECFA;font-variant-numeric:tabular-nums}
+.dash-overall i{grid-column:1 / -1;display:block;height:8px;border-radius:99px;background:#2E1D42;overflow:hidden}
+.dash-overall s{display:block;height:100%;width:0;border-radius:99px;background:var(--accent);transition:width .5s cubic-bezier(.3,.7,.2,1)}
+.dash-scale{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-top:20px;font-size:12px;font-weight:600;color:#8E7CA6;text-align:center}
+.dash-rows{--today:62.5%;margin-top:6px;display:grid;gap:12px}
+.dash-row{display:grid;gap:6px}
+.dash-row-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14.5px;font-weight:600}
+.dash-st{flex:none;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px;line-height:1.5}
+.st-done{background:var(--accent);color:var(--on-accent)}
+.st-track{background:#C9B8FF;color:var(--on-accent)}
+.st-risk{background:#F7A8BE;color:var(--on-accent)}
+.st-wait{border:1px solid #5E4C75;color:#BBA9CF;padding:1px 9px}
+.dash-track{position:relative;height:14px;border-radius:99px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 calc(12.5% - 1px),rgba(255,255,255,.09) calc(12.5% - 1px) 12.5%)}
+.dash-track::after{content:"";position:absolute;top:-4px;bottom:-4px;left:var(--today);width:2px;margin-left:-1px;background:#F3ECFA;border-radius:2px;opacity:.8;transition:left .5s cubic-bezier(.3,.7,.2,1)}
+.dash-bar{position:absolute;top:0;bottom:0;border-radius:99px;background:rgba(201,184,255,.18);border:1px dashed rgba(201,184,255,.45);overflow:hidden}
+.dash-fill{display:block;height:100%;width:0;border-radius:99px;background:#C9B8FF;transition:width .5s cubic-bezier(.3,.7,.2,1),background-color .3s ease}
+.dash-row.is-done .dash-fill{background:var(--accent)}
+.dash-row.is-risk .dash-fill{background:#F7A8BE}
+.dash-row.is-risk .dash-bar{border-color:#F7A8BE}
+.dash-note{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(124,245,196,.08);border:1.5px solid rgba(124,245,196,.45);font-size:15px;line-height:1.45;color:#E9E0F3}
+.dash-note.is-risk{background:rgba(247,168,190,.1);border-color:#F7A8BE}
+.dash-note-h{font-size:13px;font-weight:700;color:#BBA9CF;margin-bottom:2px}
+.build .dash p{max-width:none;margin-top:0}
+.dash :focus-visible{outline-color:var(--accent)}
+@media (max-width:1000px){.build-dash{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.dash-ctl{width:100%}.dash-week{flex:1}.dash-kpis b{font-size:21px}}
+@media (prefers-reduced-motion:reduce){.dash-fill,.dash-overall s,.dash-track::after{transition:none}}
 /* Tablet */
 @media (max-width:1000px){
   .job{grid-template-columns:150px minmax(0,1fr);gap:6px 28px}
@@ -691,40 +747,30 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
     <div class="sec-head"><h2>Core Competencies</h2></div>
     <div class="comp-groups">
       <article class="comp-group">
-        <h3>Communicating with people</h3>
+        <h3>Running projects</h3>
         <ul>
-          <li>Stakeholder communication</li>
-          <li>Plain-language writing</li>
-          <li>Customer service and issue resolution</li>
-          <li>Content and marketing calendars</li>
+          <li><div><b>Kickoff-to-close planning</b><small>Scope, schedules and risks mapped out before the work starts.</small></div></li>
+          <li><div><b>Agile and Scrum</b><small>Sprints, stand-ups and retros, run by a Certified ScrumMaster.</small></div></li>
+          <li><div><b>Follow-through</b><small>Action items, deadlines and handoffs tracked until they&rsquo;re done.</small></div></li>
+          <li><div><b>Product ownership</b><small>Roadmap and priorities for the web app she&rsquo;s building herself.</small></div></li>
         </ul>
       </article>
       <article class="comp-group">
-        <h3>Running projects and operations</h3>
+        <h3>Connecting people</h3>
         <ul>
-          <li>Project management</li>
-          <li>Scheduling and coordination</li>
-          <li>Agile and Scrum</li>
-          <li>Cross-functional coordination</li>
-          <li>Product roadmap and ownership</li>
+          <li><div><b>Stakeholder updates</b><small>Clients and teams kept informed from first contact to finish.</small></div></li>
+          <li><div><b>Cross-functional teamwork</b><small>Linked marketing and customer service, two teams that rely on each other.</small></div></li>
+          <li><div><b>Plain-language writing</b><small>Complex product details turned into content that grew reach and engagement.</small></div></li>
+          <li><div><b>Problem solving</b><small>Customer issues resolved with patience and precision.</small></div></li>
         </ul>
       </article>
       <article class="comp-group">
-        <h3>Research and data</h3>
+        <h3>Working smarter with AI</h3>
         <ul>
-          <li>Documentation and data accuracy</li>
-          <li>Research and reporting</li>
-          <li>Analytics-driven improvement</li>
-          <li>Cybersecurity fundamentals</li>
-        </ul>
-      </article>
-      <article class="comp-group">
-        <h3>Working with AI</h3>
-        <ul>
-          <li>Claude</li>
-          <li>Building custom dashboards with Claude</li>
-          <li>Dashboards for managing projects</li>
-          <li>Dashboards for planning</li>
+          <li><div><b>Custom dashboards with Claude</b><small>Builds dashboards that show projects and plans at a glance.</small></div></li>
+          <li><div><b>Analytics-driven improvement</b><small>Used each campaign&rsquo;s results to make the next one better.</small></div></li>
+          <li><div><b>Accurate documentation</b><small>Records, reports and follow-ups kept clean and current.</small></div></li>
+          <li><div><b>Security-minded</b><small>CompTIA Cybersecurity Certified, careful with systems and customer data.</small></div></li>
         </ul>
       </article>
     </div>
@@ -1023,6 +1069,37 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
               <button type="button" class="btn er-go er-next" data-er-again hidden>Next case</button>
             </div>
           </div>
+        </div>
+      </article>
+      <article class="build build-dash">
+        <div class="dash-info">
+          <div class="proj-tag"><span class="proj-num">Personal Project 3</span></div>
+          <h3>Custom Project Dashboards</h3>
+          <p>I use Claude to build custom dashboards that help me manage projects and planning. This one is an example, filled with sample data for an eight-week website relaunch.</p>
+          <p>Step through the weeks to watch progress update, catch a task that&rsquo;s falling behind and see what needs attention next.</p>
+          <ul class="chips" aria-label="Skills used">
+            <li class="chip">Built with Claude</li><li class="chip">Planning and tracking</li><li class="chip">Spotting risks early</li>
+          </ul>
+        </div>
+        <div class="dash" data-dash>
+          <div class="dash-top">
+            <div class="dash-name"><b>Website relaunch</b><span class="dash-sample">Sample data</span></div>
+            <div class="dash-ctl" role="group" aria-label="Choose a week">
+              <button type="button" class="dash-btn" data-dash-prev aria-label="Previous week"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg></button>
+              <span class="dash-week" data-dash-week aria-live="polite">Week 5 of 8</span>
+              <button type="button" class="dash-btn" data-dash-next aria-label="Next week"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5"/></svg></button>
+              <button type="button" class="dash-play" data-dash-play>Play</button>
+            </div>
+          </div>
+          <dl class="dash-kpis">
+            <div><dt>Done</dt><dd><b data-k="done">0</b> of 6</dd></div>
+            <div><dt>On track</dt><dd><b data-k="track">0</b></dd></div>
+            <div><dt>At risk</dt><dd><b data-k="risk">0</b></dd></div>
+          </dl>
+          <div class="dash-overall"><span>Overall progress</span><b data-k="pct">0%</b><i><s data-k="bar"></s></i></div>
+          <div class="dash-scale" aria-hidden="true"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>W8</span></div>
+          <ol class="dash-rows" data-dash-rows aria-label="Tasks"></ol>
+          <div class="dash-note" data-dash-note-box><p class="dash-note-h">Needs attention</p><p data-dash-note aria-live="polite"></p></div>
         </div>
       </article>
     </div>
@@ -1510,6 +1587,83 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
   }
   if (!reduce) requestAnimationFrame(swim);
   syncButtons();
+})();
+</script>
+<script>
+// Project 3: sample project dashboard. Sample data only.
+(function () {
+  var root = document.querySelector('[data-dash]'); if (!root) return;
+  var W = 8, week = 5, timer = null;
+  var TASKS = [
+    { name: 'Kickoff and goals', s: 0, e: 1 },
+    { name: 'Content audit', s: 0, e: 3 },
+    { name: 'New design', s: 1, e: 5 },
+    { name: 'Build pages', s: 3, e: 7, lag: { 5: 0.3, 6: 0.15 } },
+    { name: 'Testing', s: 4, e: 8 },
+    { name: 'Launch', s: 7, e: 8 }
+  ];
+  var NOTES = {
+    5: 'Build pages is falling behind. Next step: bring in a second developer and check progress again next week.',
+    6: 'Build pages is catching up with the extra help, but it still needs watching before testing ramps up.',
+    7: 'Build pages caught up, so nothing is at risk. Up next: launch prep in week 8.',
+    8: 'Everything is done and the site is live. Next step: a short wrap-up to capture what went well.'
+  };
+  var LABEL = { done: 'Done', track: 'On track', risk: 'At risk', wait: 'Not started' };
+  var $ = function (q) { return root.querySelector(q); };
+  var list = $('[data-dash-rows]'), weekEl = $('[data-dash-week]'), note = $('[data-dash-note]'), noteBox = $('[data-dash-note-box]');
+  var prev = $('[data-dash-prev]'), next = $('[data-dash-next]'), play = $('[data-dash-play]');
+  var k = { done: $('[data-k="done"]'), track: $('[data-k="track"]'), risk: $('[data-k="risk"]'), pct: $('[data-k="pct"]'), bar: $('[data-k="bar"]') };
+
+  var rows = TASKS.map(function (t) {
+    var li = document.createElement('li'); li.className = 'dash-row';
+    li.innerHTML = '<div class="dash-row-top"><span class="dash-task"></span><span class="dash-st"></span></div>' +
+      '<div class="dash-track"><span class="dash-bar"><span class="dash-fill"></span></span></div>';
+    li.querySelector('.dash-task').textContent = t.name;
+    var bar = li.querySelector('.dash-bar');
+    bar.style.left = (t.s / W * 100) + '%'; bar.style.width = ((t.e - t.s) / W * 100) + '%';
+    list.appendChild(li);
+    return { li: li, st: li.querySelector('.dash-st'), fill: li.querySelector('.dash-fill'), t: t };
+  });
+
+  function render() {
+    var c = { done: 0, track: 0, risk: 0 }, sum = 0;
+    rows.forEach(function (r) {
+      var t = r.t, exp = Math.max(0, Math.min(1, (week - t.s) / (t.e - t.s)));
+      var lag = (t.lag && t.lag[week]) || 0, act = Math.max(0, exp - lag);
+      var st = act >= 1 ? 'done' : (week <= t.s ? 'wait' : (lag > 0 ? 'risk' : 'track'));
+      if (c[st] !== undefined) c[st]++;
+      sum += act;
+      r.li.className = 'dash-row is-' + st;
+      r.st.className = 'dash-st st-' + st; r.st.textContent = LABEL[st];
+      r.fill.style.width = (act * 100) + '%';
+      r.li.setAttribute('aria-label', t.name + ': ' + LABEL[st] + ', ' + Math.round(act * 100) + '% done');
+    });
+    var pct = Math.round(sum / rows.length * 100);
+    k.done.textContent = c.done; k.track.textContent = c.track; k.risk.textContent = c.risk;
+    k.pct.textContent = pct + '%'; k.bar.style.width = pct + '%';
+    k.risk.parentNode.parentNode.classList.toggle('has-risk', c.risk > 0);
+    list.style.setProperty('--today', (week / W * 100) + '%');
+    weekEl.textContent = 'Week ' + week + ' of ' + W;
+    var msg = NOTES[week];
+    if (!msg) {
+      var up = TASKS.filter(function (t) { return t.s === week; }).map(function (t) { return t.name; });
+      msg = 'Nothing is at risk.' + (up.length ? ' Up next: ' + up.join(' and ') + ' starts in week ' + (week + 1) + '.' : '');
+    }
+    note.textContent = msg;
+    noteBox.classList.toggle('is-risk', c.risk > 0);
+    prev.disabled = week <= 1; next.disabled = week >= W;
+  }
+  function stop() { clearInterval(timer); timer = null; play.textContent = 'Play'; }
+  function go(n) { week = Math.max(1, Math.min(W, n)); render(); }
+  prev.addEventListener('click', function () { stop(); go(week - 1); });
+  next.addEventListener('click', function () { stop(); go(week + 1); });
+  play.addEventListener('click', function () {
+    if (timer) { stop(); return; }
+    if (week >= W) go(1);
+    play.textContent = 'Pause';
+    timer = setInterval(function () { if (week >= W) { stop(); return; } go(week + 1); }, 1300);
+  });
+  render();
 })();
 </script>
 </body>

@@ -556,8 +556,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
 }
 
 /* Project 3: sample project dashboard */
-.build-dash{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px clamp(32px,4vw,64px);align-items:center;min-height:0;background:#C8F3DF;border:1px solid #C8F3DF;color:var(--on-accent)}
-.build-dash .dash{order:-1}
+.build-dash{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px clamp(32px,4vw,64px);align-items:center;min-height:0;background:#C8F3DF;border:1px solid #C8F3DF;color:var(--on-accent)}
 .build-dash .proj-num{background:var(--on-accent);color:#C8F3DF}
 .dash-info{display:flex;flex-direction:column;align-items:flex-start}
 .dash-info h3{margin-top:0;padding-top:16px}
@@ -606,7 +605,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--soft);fo
 .dash-note-h{font-size:13px;font-weight:700;color:#BBA9CF;margin-bottom:2px}
 .build .dash p{max-width:none;margin-top:0}
 .dash :focus-visible{outline-color:var(--accent)}
-@media (max-width:1000px){.build-dash{grid-template-columns:minmax(0,1fr)}.build-dash .dash{order:0}}
+@media (max-width:1000px){.build-dash{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:760px){.dash-ctl{width:100%}.dash-week{flex:1}.dash-kpis b{font-size:21px}}
 @media (prefers-reduced-motion:reduce){.dash-fill,.dash-overall s,.dash-track::after{transition:none}}
 /* Tablet */

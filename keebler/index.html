@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melanie Schoenberg, Career Roadmap for Keebler Health</title>
+<meta name="claude:search" content="A one-page career roadmap written like software release notes, made for a job application. Dark plum and mint page with a four-column roadmap board, shipped and retired versions, work in progress, the next release and an honest known-bug report.">
+<meta name="description" content="Melanie Schoenberg's career as a product roadmap: what she has shipped, retired, is building now and where she is headed next, for the Implementation Manager role at Keebler Health.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1E0F2E">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://melanieschoenberg.com/keebler/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1E0F2E;--ink:#F3ECFA;--soft:#C9B9DC;--line:#47305F;--card:#2B1741;--accent:#7CF5C4;--on-accent:#1E0F2E;--bug:#FFD95A;
+--display:'Anton','Arial Narrow',Impact,sans-serif;--body:'DM Sans',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;--gutter:clamp(18px,4vw,40px)}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
+.disp{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px 0 8px}
+.top b{font-family:var(--display);font-weight:400;font-size:22px;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn-fill{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(28px,6vh,72px) 0 clamp(40px,6vh,72px)}
+.hero h1{font-size:clamp(46px,7vw,96px)}
+.hero h1 span{color:var(--accent)}
+.hero p{margin-top:20px;font-size:clamp(19px,1.7vw,22px);font-weight:500;max-width:34ch}
+.hero .for{display:inline-block;margin-top:22px;background:var(--accent);color:var(--on-accent);font-weight:700;border-radius:999px;padding:8px 18px;font-size:16px}
+.board{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.board-head{display:flex;justify-content:space-between;gap:12px;font-weight:700;margin-bottom:14px}
+.board-head small{color:var(--soft);font-weight:500;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.col{background:rgba(255,255,255,.04);border-radius:14px;padding:10px 8px;display:flex;flex-direction:column;gap:8px}
+.col h3{font-size:14px;font-weight:700;color:var(--soft);padding:0 4px 2px}
+.chip{background:#3B2458;border:1px solid #533A73;border-radius:10px;padding:8px 9px;font-size:14px;font-weight:600;line-height:1.25}
+.col.ship .chip{border-color:var(--accent)}
+.col.dep .chip{background:transparent;color:var(--soft);text-decoration:line-through;text-decoration-color:rgba(201,185,220,.6)}
+.col.now .chip{border-style:dashed;border-color:var(--accent)}
+.col.next .chip{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.col.bug .chip{background:var(--bug);color:#2A1606;border-color:var(--bug)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+@media(max-width:560px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Sections */
+section{padding:clamp(56px,8vw,104px) 0}
+.light{background:#F3ECFA;color:#1E0F2E;--soft:#5E4C75;--line:#DCCDEB;--card:#fff}
+.tint{background:#E6D9F3;color:#1E0F2E;--soft:#5E4C75;--line:#D2C0E6;--card:#fff}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:clamp(24px,3vw,40px)}
+.head h2{font-size:clamp(40px,5vw,64px)}
+.head p{color:var(--soft);font-size:18px;max-width:46ch}
+.rel{display:grid;gap:16px}
+.r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 32px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,2.6vw,32px)}
+.ver{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.pill{display:inline-block;border-radius:999px;padding:5px 13px;font-weight:700;font-size:15px;background:#1E0F2E;color:var(--accent);white-space:nowrap}
+.when{color:var(--soft);font-weight:600;font-size:16px}
+.r h3{font-size:clamp(21px,2vw,25px);font-weight:700;line-height:1.2}
+.r .org{color:var(--soft);margin-top:4px}
+.r ul{margin-top:12px;display:grid;gap:8px}
+.r li{position:relative;padding-left:22px}
+.r li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:#7A4FB0}
+.r .note{margin-top:12px;font-weight:600;color:#1F7A55}
+@media(max-width:700px){.r{grid-template-columns:1fr}.ver{flex-direction:row;flex-wrap:wrap;align-items:center}}
+/* Deprecated */
+.deps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dep{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.dep .old{font-weight:700;font-size:20px;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:#B23A48}
+.dep .tag{display:inline-block;margin:10px 0 12px;font-size:14px;font-weight:700;color:#8A2433;background:#F8DCE1;border-radius:999px;padding:4px 12px}
+.dep .new{font-weight:600}
+.dep .new b{color:#1F7A55}
+@media(max-width:900px){.deps{grid-template-columns:1fr}}
+/* Next release */
+.fit{width:100%;border-collapse:collapse;margin-top:8px;font-size:17px}
+.fit th{text-align:left;font-size:15px;color:var(--soft);font-weight:700;padding:0 16px 12px 0;border-bottom:1px solid var(--line)}
+.fit td{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.fit td:first-child{font-weight:700;width:42%}
+.big{background:var(--card);border:2px solid var(--accent);border-radius:24px;padding:clamp(24px,3vw,40px)}
+.big h3{font-size:clamp(26px,3vw,36px)}
+.big .lead{margin-top:10px;font-size:19px;max-width:70ch}
+.later{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.later div{background:var(--card);border:1.5px dashed var(--accent);border-radius:22px;padding:24px}
+.later h3{font-size:20px;margin:8px 0 6px}
+@media(max-width:760px){.later{grid-template-columns:1fr}.fit thead{display:none}.fit tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.fit td{border:0;padding:4px 0;width:auto!important}}
+/* Bug */
+.bugcard{background:#FFF6D6;color:#2A1606;border:2px solid var(--bug);border-radius:24px;padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 40px}
+.bugcard h3{font-size:clamp(24px,2.6vw,32px)}
+.bugcard .id{display:inline-block;background:var(--bug);border-radius:999px;padding:5px 13px;font-weight:700;font-size:15px;margin-bottom:12px}
+.bugcard dl{margin:0;display:grid;gap:14px}
+.bugcard dt{font-weight:700;font-size:15px;color:#7A5A12}
+.bugcard dd{margin:2px 0 0}
+@media(max-width:760px){.bugcard{grid-template-columns:1fr}}
+/* Footer */
+.end{text-align:center}
+.end h2{font-size:clamp(40px,6vw,80px)}
+.end p{margin:16px auto 0;max-width:52ch;font-size:19px}
+.end .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.end .contact{margin-top:24px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><b>MELANIE SCHOENBERG</b><a class="btn" href="../project-manager/">Full resume</a></header>
+  <div class="hero">
+    <div>
+      <h1 class="disp">My career,<br><span>as a product</span><br>roadmap</h1>
+      <p>You asked what I’ve shipped, what I’ve retired, what I’m building now and where it’s all headed. Here it is, written like release notes.</p>
+      <span class="for">Implementation Manager, Keebler Health</span>
+    </div>
+    <div class="board" aria-label="Roadmap board">
+      <div class="board-head">Melanie Schoenberg <small>Version 4.0, live</small></div>
+      <div class="cols">
+        <div class="col ship"><h3>Shipped</h3><div class="chip">Clinical rotations</div><div class="chip">Medical supply, 5 years</div><div class="chip">Business degree</div><div class="chip">Scrum Master</div></div>
+        <div class="col dep"><h3>Retired</h3><div class="chip">Paper resume</div><div class="chip">Social media as a day job</div><div class="chip">Status from memory</div></div>
+        <div class="col now"><h3>Building</h3><div class="chip">Project Manager</div><div class="chip">MCAT study tool</div><div class="chip">Claude dashboards</div></div>
+        <div class="col next"><h3>Next</h3><div class="chip">Keebler Health</div><div class="chip">Healthcare data standards</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="light" id="shipped">
+  <div class="wrap">
+    <div class="head"><h2 class="disp">Shipped</h2><p>Every release built on the last one.</p></div>
+    <ul class="rel">
+      <li class="r"><div class="ver"><span class="pill">v1.0</span><span class="when">High school</span></div>
+        <div><h3>Clinical rotations</h3><p class="org">Bethesda Hospital West, healthcare program</p>
+        <ul><li>Three days a week for a full year inside a working hospital.</li><li>Where I first saw how much care depends on people, process and good information arriving on time.</li></ul></div></li>
+      <li class="r"><div class="ver"><span class="pill">v2.0</span><span class="when">10/2019 to 4/2020</span></div>
+        <div><h3>Marketing Coordinator and Copywriter</h3><p class="org">Pharma Supply, Inc., a medical supply company</p>
+        <ul><li>Promoted from Account Manager after three months.</li><li>Managed client accounts and product education.</li></ul></div></li>
+      <li class="r"><div class="ver"><span class="pill">v2.1</span><span class="when">10/2020 to 7/2024</span></div>
+        <div><h3>Customer Service and Social Media Manager</h3><p class="org">Pharma Supply, Inc.</p>
+        <ul><li>Rehired after a COVID-19 layoff and promoted to lead social media and customer service.</li><li>Linked two teams that rely on each other: marketing and customer service.</li><li>Turned detailed medical product information into plain language for consumers and business buyers.</li><li>Delivered newsletters, blogs and emails on schedule, using each cycle’s results to improve the next.</li></ul></div></li>
+      <li class="r"><div class="ver"><span class="pill">v3.0</span><span class="when">2021 to 2025</span></div>
+        <div><h3>Bachelor of Business Administration</h3><p class="org">Florida Atlantic University, Dean’s List</p>
+        <ul><li>Earned while working full time.</li><li>2025 add-ons: Project Management Professional Certificate, Certified ScrumMaster and CompTIA Cybersecurity.</li></ul></div></li>
+      <li class="r"><div class="ver"><span class="pill">v4.0</span><span class="when">7/2024 to now</span></div>
+        <div><h3>Project Manager</h3><p class="org">Forbes Hospitality, recruiting and HR consulting</p>
+        <ul><li>Coordinate client projects, including work for clients in Nassau, Bahamas.</li><li>Keep clients and candidates updated from first contact through hire.</li><li>Track open items and follow-ups so deadlines are met.</li></ul>
+        <p class="note">Live in production today.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="tint" id="retired">
+  <div class="wrap">
+    <div class="head"><h2 class="disp">Retired</h2><p>Things I stopped doing, and what replaced them.</p></div>
+    <div class="deps">
+      <div class="dep"><p class="old">The paper resume</p><span class="tag">Retired</span><p class="new"><b>Replaced by:</b> my own website, so you can see the work, not just read about it.</p></div>
+      <div class="dep"><p class="old">Social media as my day job</p><span class="tag">Retired 2024</span><p class="new"><b>Replaced by:</b> project management. I kept the part I loved most, writing clearly for people who are busy.</p></div>
+      <div class="dep"><p class="old">Tracking status from memory and email</p><span class="tag">Retired</span><p class="new"><b>Replaced by:</b> dashboards I build with Claude that show every project at a glance.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="building">
+  <div class="wrap">
+    <div class="head"><h2 class="disp">Building now</h2><p>Work in progress, and why it matters for this role.</p></div>
+    <ul class="rel">
+      <li class="r" style="background:var(--card)"><div class="ver"><span class="pill" style="background:var(--accent);color:var(--on-accent)">In progress</span></div>
+        <div><h3>MCAT study tool for pre-med students</h3><p class="org" style="color:var(--soft)">I own it end to end</p>
+        <ul><li>Product concept, feature roadmap and development, from idea to working screens.</li><li>Courses, practice tests, adaptive flashcards and ER patient cases, built around each student’s test date.</li><li>It keeps me close to the clinical side of healthcare while I sharpen how I plan and ship.</li></ul></div></li>
+      <li class="r" style="background:var(--card)"><div class="ver"><span class="pill" style="background:var(--accent);color:var(--on-accent)">In progress</span></div>
+        <div><h3>Project dashboards built with Claude</h3><p class="org" style="color:var(--soft)">AI that removes friction</p>
+        <ul><li>Custom dashboards that show progress, flag tasks falling behind and surface what needs attention next.</li><li>The same habit Keebler asks for: using AI tools to build capacity for the whole team.</li></ul></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="light" id="next">
+  <div class="wrap">
+    <div class="head"><h2 class="disp">Where this is headed</h2><p>The next release brings my two paths together: healthcare and project delivery.</p></div>
+    <div class="big">
+      <span class="pill">v5.0, planned</span>
+      <h3 class="disp" style="margin-top:14px">Implementation Manager, Keebler Health</h3>
+      <p class="lead">Keebler helps primary care groups, ACOs and health plans act on their data. That only works if each customer actually adopts it. Helping people adopt something new, and keeping everyone informed while they do, is the work I already do every day.</p>
+      <table class="fit">
+        <thead><tr><th>What Keebler needs</th><th>What I bring</th></tr></thead>
+        <tbody>
+          <tr><td>Be the person the customer trusts from pilot through adoption</td><td>Kept clients and candidates updated from first contact through hire at Forbes Hospitality.</td></tr>
+          <tr><td>Plans, milestones and communication rhythms</td><td>Certified ScrumMaster: sprints, stand-ups and retros, with action items tracked until they are done.</td></tr>
+          <tr><td>Speak credibly to a clinician and to an executive</td><td>Five years turning medical product details into plain language, plus a year of clinical rotations in a hospital.</td></tr>
+          <tr><td>Hands-on data work: rosters, system access and file transfers</td><td>Careful documentation and data accuracy, and CompTIA Cybersecurity training for handling systems and sensitive data.</td></tr>
+          <tr><td>Make the second customer easier than the first</td><td>I used each campaign’s results to make the next one better, and I build tools that keep the lessons.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="later">
+      <div><span class="pill">v5.1</span><h3>Learn healthcare data standards</h3><p>FHIR, HL7 and HIPAA in my first months, so I can speak the customer’s technical language with confidence.</p></div>
+      <div><span class="pill">v6.0</span><h3>Build the playbook</h3><p>Turn each implementation into a repeatable playbook the whole team can use and improve.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="bug">
+  <div class="wrap">
+    <div class="head"><h2 class="disp">Known bug</h2><p>Every honest roadmap has one.</p></div>
+    <div class="bugcard">
+      <div><span class="id">Bug 001, open</span><h3 class="disp">Speaking up in big meetings</h3><p style="margin-top:12px">In small groups and one-on-ones I’m confident. In a big meeting, I sometimes wait too long to share a point, even when I know it would help.</p></div>
+      <dl>
+        <div><dt>Impact</dt><dd>A good idea or an early warning can arrive later than it should.</dd></div>
+        <div><dt>Workaround</dt><dd>I come in with my key points written down, and I follow up in writing so nothing gets lost.</dd></div>
+        <div><dt>Status</dt><dd>Patch in progress. I’m practicing raising my first point early in every meeting.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="tint end">
+  <div class="wrap">
+    <h2 class="disp">Ready to ship v5.0</h2>
+    <p>I’d love to help Keebler’s customers go from pilot to real results.</p>
+    <div class="acts"><a class="btn btn-fill" href="../project-manager/">See my full resume</a><a class="btn" style="border-color:#1E0F2E;color:#1E0F2E" href="mailto:MelanieSchoenberg@outlook.com">Email me</a></div>
+    <p class="contact">MelanieSchoenberg@outlook.com &nbsp;|&nbsp; 561-315-7228</p>
+  </div>
+</section>
+</body>
+</html>
